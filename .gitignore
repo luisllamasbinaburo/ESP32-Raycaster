@@ -1,0 +1,23 @@
+# Reference project supplied locally; kept untouched.
+/ESP32-Wireframe/
+
+# Build products and IDE state
+build/
+__vm/
+.vs/
+.vscode/
+Debug/
+Release/
+*.sln
+*.vcxproj*
+*.suo
+*.user
+*.bin
+*.elf
+*.o
+*.ppm
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db
+desktop.ini
